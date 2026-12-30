@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="126" viewBox="0 0 1080 126" role="img" aria-label="ztool: 浏览器里的全能格式转换工具箱：FFmpeg.wasm 在本地跑，文件不离开设备。">
+  <text x="12" y="50" font-family="'Georgia', 'Times New Roman', 'Songti SC', 'STSong', serif" font-style="italic" font-size="22" fill="#6e7681">iii.</text>
+  <text x="64" y="50" font-family="'Georgia', 'Times New Roman', 'Songti SC', 'STSong', serif" font-style="italic" font-weight="700" font-size="31" fill="#e6e1d8">ztool</text>
+  
+  <text x="880" y="46" text-anchor="end" font-family="'Noto Sans CJK SC', 'PingFang SC', 'Hiragino Sans GB', 'Noto Serif CJK SC', 'Microsoft YaHei', sans-serif" font-size="16" fill="#9aa4b2">Pages · WASM</text>
+  <line x1="0" y1="0" x2="0" y2="0" stroke="none"/>
+  <line x1="64" y1="66" x2="1064" y2="66" stroke="#3f3d56" stroke-width="1" stroke-dasharray="2 5"/>
+  <text x="64" y="95" font-family="'Noto Sans CJK SC', 'PingFang SC', 'Hiragino Sans GB', 'Noto Serif CJK SC', 'Microsoft YaHei', sans-serif" font-size="20" fill="#e6e1d8" opacity="0.9">浏览器里的全能格式转换工具箱：FFmpeg.wasm 在本地跑，文件不离开设备。</text>
+  <text x="64" y="118" font-family="'Georgia', 'Times New Roman', 'Songti SC', 'STSong', serif" font-style="italic" font-size="15.5" fill="#9aa4b2">In-browser converter — files never leave your device.</text>
+</svg>
